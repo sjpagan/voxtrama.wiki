@@ -50,7 +50,7 @@ Which model to pick, in short:
 
 Inside the containers, the host is called `host.docker.internal`, so Voxtrama reaches Ollama at `http://host.docker.internal:11434`. With no address configured, the guided setup tries exactly that address.
 
-![The Model ready step, where Voxtrama connects to Ollama](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/model-ready.png)
+![The Model ready step, where Voxtrama connects to Ollama](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
 
 1. In Voxtrama, open the **Model ready** step of the guided setup. From a running installation: **Settings**, then **Restart setup**, then continue to **Model ready**.
 2. Wait for the panel to read "Ollama" with "Connected".
@@ -67,7 +67,7 @@ To change the model later, without redoing the setup, open **Settings** and use 
 
 ### Ollama on Linux
 
-A native Ollama on Linux listens on `127.0.0.1` by default. The web server and the worker reach the host as `host.docker.internal`: `compose.yaml` maps that name to the host with `extra_hosts: host.docker.internal:host-gateway`, which Docker Engine on Linux needs and Docker Desktop provides by itself. The container connects through the Docker bridge, not through `127.0.0.1`, so it reaches Ollama only if Ollama listens on an address the bridge can reach. The `OLLAMA_HOST` environment variable sets that address; the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md) explains how to set it for your installation and what exposing it means for your network.
+A native Ollama on Linux listens on `127.0.0.1` by default. The web server and the worker reach the host as `host.docker.internal`: `compose.yaml` maps that name to the host with `extra_hosts: host.docker.internal:host-gateway`, which Docker Engine on Linux needs and Docker Desktop provides by itself. The container connects through the Docker bridge, not through `127.0.0.1`, so it reaches Ollama only if Ollama listens on an address the bridge can reach. The `OLLAMA_HOST` environment variable sets that address; the [Ollama FAQ](https://docs.ollama.com/faq#how-can-i-expose-ollama-on-my-network) explains how to set it for your installation and what exposing it means for your network.
 
 ### Ollama at another address
 

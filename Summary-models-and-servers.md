@@ -23,7 +23,7 @@ When the model is set but the server does not answer, the banner reads **No summ
 
 You should see: **Connected** with the server's host, and the models Ollama has, each with its size and **Installed**. Pick one and choose **Continue**. You can also choose the model later in **Settings** under **Change generative model**.
 
-![Model ready: Ollama found, with its models](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/model-ready.png)
+![Model ready: Ollama found, with its models](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
 
 Ollama runs outside Docker, directly on your machine. From inside the containers, Voxtrama reaches it at `host.docker.internal:11434`, which is the address the guided setup tries. [Set up the summary model](Set-up-the-summary-model) walks through the installation.
 
@@ -92,7 +92,7 @@ The context window is the amount of text a model reads at once. Ollama calls the
 
 1. During the setup, Voxtrama reads the model's maximum from Ollama and stores it in `voxtrama.toml`. When no measurement exists, for example for a model chosen outside the setup, Voxtrama uses 8192 tokens.
 2. Voxtrama splits a long transcript into parts of about 12 000 characters. It cuts at the longest pause near the boundary, and reads each part together with the end of the part before and the start of the part after, so that a point made across a cut keeps its conclusion. The size of a part is fixed. It does not follow the limit.
-3. For each part, Voxtrama asks Ollama for a context of the estimated prompt, plus 4096 tokens reserved for the answer, plus 512 tokens, between 4096 tokens and the limit.
+3. For each part, Voxtrama asks Ollama for a context equal to the estimated prompt plus 4096 tokens for the answer plus 512 tokens, kept between 4096 tokens and the limit.
 4. The results of the parts are joined into one recap.
 
 **Use at most**, in **Settings** under **Change generative model** and on the **Model ready** page, lowers the limit Voxtrama uses. It can only lower the limit and never raise it past the model's maximum.

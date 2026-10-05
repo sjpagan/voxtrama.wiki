@@ -2,7 +2,7 @@
 
 Voxtrama tells the voices of a recording apart (speaker diarization), labels them `spk0`, `spk1` and so on, and lets you give each voice a name. Telling speakers apart is automatic and can be wrong, so every step on this page can be corrected by hand.
 
-![The Speakers tab](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/speakers.png)
+![The Speakers tab](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/speakers.png)
 
 ## How Voxtrama tells voices apart
 
@@ -15,7 +15,7 @@ Speakers are told apart inside one recording. Voxtrama does not recognise a pers
 > [!NOTE]
 > **Why Voxtrama keeps no voice print**
 >
-> Voxtrama computes embeddings only while the **Identify speakers** step runs and does not store them. It keeps labels and the names you type, so no biometric profile of a person is kept in the installation. This matters under the GDPR. The price is that you name the speakers of each recording by hand.
+> Voxtrama computes embeddings only while the **Identify speakers** step runs and does not store them. It keeps labels and the names you type, so no biometric profile of a person is kept in the installation. Biometric data used to identify a person is a special category of personal data under GDPR Article 9. The price is that you name the speakers of each recording by hand.
 
 ## The Speakers tab
 
@@ -69,7 +69,7 @@ When one sentence is attributed to the wrong person, change it in the **Explore*
 
     You should see: the line with the new speaker.
 
-![Giving one sentence to another speaker](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/explore-fix.png)
+![Giving one sentence to another speaker](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/explore-fix.png)
 
 Only that sentence changes. The speaker's other sentences and the name of the voice stay as they are. The **Explore** tab is the only place where a single sentence is changed; the chips on the **Transcript** tab only show who speaks.
 

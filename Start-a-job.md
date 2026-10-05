@@ -2,7 +2,7 @@
 
 A job is one recording, one workflow and the choices it runs with. You start it from the home page, which is titled **New job**.
 
-![The new-job form with two files added](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/new-job.png)
+![The new-job form with two files added](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/new-job.png)
 
 ## Add the audio
 
@@ -81,7 +81,7 @@ When you leave **Context** empty, Voxtrama deduces a context from the transcript
 
 **Advanced** is closed by default. It opens the choices this one job can make. Each field starts from the installation's own setting and shows the tag **Default**. A field you move shows **Changed**, and only changed fields become the job's own choices.
 
-![The Advanced options](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/new-job-advanced.png)
+![The Advanced options](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/new-job-advanced.png)
 
 | Option | Values | What it does |
 |---|---|---|
@@ -116,7 +116,7 @@ The **Summary model** list holds the model configured in the installation, plus 
 | 4 | about 12 points covering every topic discussed, a short paragraph each |
 | 5 | every theme: one point per minute of recording, from 15 to 40, each a paragraph of four to six sentences, with a quote for each point |
 
-A long transcript is read in windows of about 12,000 characters, and each window is asked for its share of the points, so the whole recap keeps about the length the level promises. A window that does not fit in the summary model's context makes the step fail; [Summary models and servers](Summary-models-and-servers) explains the limit.
+A long transcript is read in windows of about 12 000 characters, and each window is asked for its share of the points, so the whole recap keeps about the length the level promises. A window that does not fit in the summary model's context makes the step fail; [Summary models and servers](Summary-models-and-servers) explains the limit.
 
 ### Recap language and language detection
 

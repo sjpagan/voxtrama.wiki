@@ -2,7 +2,7 @@
 
 Voxtrama is a self-hosted tool that transcribes recordings, tells the speakers apart and turns the transcript into a recap whose every point carries a quote you can play back. It is local-first: it runs in Docker on your own machine, offline once its models are downloaded, and the audio never leaves the installation unless you point a job at a remote model server yourself.
 
-![A finished job: the recap, with each point linked to the moment it was said](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/job-recap.png)
+![A finished job: the recap, with each point linked to the moment it was said](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-recap.png)
 
 ## What Voxtrama does
 
@@ -17,7 +17,7 @@ Voxtrama takes a recording you already have (a meeting, a lesson, an interview) 
 
 ## What Voxtrama does not do, on purpose
 
-- **It does not remember voices.** Speakers are told apart inside one recording. No voice print is kept to recognise a person in the next recording, so you name speakers by hand. This keeps biometric data out of the installation, which matters under the GDPR.
+- **It does not remember voices.** Speakers are told apart inside one recording. No voice print is kept to recognise a person in the next recording, so you name speakers by hand. This keeps biometric data, a special category of personal data under GDPR Article 9, out of the installation.
 - **It does not download audio from other sites.** It works on files you already have.
 - **It does not use a graphics card for transcription.** The Voxtrama image is CPU only. A summary model can use a graphics card if the Ollama server it runs on has one.
 - **It does not transcribe in real time.** It processes finished recordings, not a live microphone.

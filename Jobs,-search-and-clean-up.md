@@ -6,7 +6,7 @@
 
 The **Jobs** page shows one row per job, with the columns **Name**, **Workflow**, **Audio length**, **Date** and **Status**. The date is shown in your own time zone. A running job shows how many of its steps are done, such as "2 of 4". **Clean up** and **New job** are at the top of the page.
 
-![The Jobs page](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/jobs.png)
+![The Jobs page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/jobs.png)
 
 The **⋮** menu on each row has these entries:
 
@@ -33,7 +33,7 @@ The search field at the top of every page, **Search transcripts and jobs...**, l
 
 The results page says "N matches in M jobs", groups the results by job and shows the time, the speaker and the sentence with the match marked. Click a result to open the job at that sentence. A job found only by its name says "Found in the job's name." At most 500 results are returned. A search without results says "The search produced no results."
 
-![Search results](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/search.png)
+![Search results](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/search.png)
 
 Search does not look into recaps, extractions or settings. To search a recap, use **Search recap** in the job's **Recap** tab; see [Read and check the results](Read-and-check-the-results).
 

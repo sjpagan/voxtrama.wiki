@@ -6,7 +6,7 @@ You correct a point of a recap by hand, and you regenerate a job to run it again
 
 Under each card of the **Verified output** in the **Transcript** tab, **Edit or link to another turn** opens two fields.
 
-![Correcting a point of the verified output](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/output-edit.png)
+![Correcting a point of the verified output](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/output-edit.png)
 
 1. Open the **Transcript** tab and find the card of the point.
 2. Open **Edit or link to another turn** under the card.
@@ -26,7 +26,7 @@ Speaker names and the speaker of a single sentence are corrected elsewhere; see 
 
 **Regenerate job** runs the job again on the same recording, with the workflow, the context or any advanced option changed. The button is in the head of the job page for a job that is completed, failed, interrupted or cancelled. The **Jobs** page offers **Regenerate** in the menu of a completed job; for a failed job, use **Retry this step**, as the section "Retry and Regenerate" explains.
 
-![The Regenerate panel](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/regenerate.png)
+![The Regenerate panel](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/regenerate.png)
 
 1. Open the job and press **Regenerate job** in its head.
 

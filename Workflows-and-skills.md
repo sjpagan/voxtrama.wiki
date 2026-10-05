@@ -4,7 +4,7 @@ A **workflow** is the list of steps a job runs. A **skill** is what one step doe
 
 Open **Workflow** in the side bar to see them.
 
-![The Workflow page](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/workflows.png)
+![The Workflow page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/workflows.png)
 
 ## The system workflows
 
@@ -12,7 +12,7 @@ Open **Workflow** in the side bar to see them.
 |---|---|---|
 | **Meeting decisions** | Transcribe, Identify speakers, Recap, Extract decisions | key points, and the decisions with owner and deadline |
 | **Lesson companion** | Transcribe, Identify speakers, Recap, Extract concepts | key points, and the concepts with their definitions |
-| **Research interview** | Transcribe, Identify speakers, Recap, Find themes | key points, and the themes with the insight behind each |
+| **Research interview** | Transcribe, Identify speakers, Recap, Find themes | key points, and the themes, each with its insight |
 | **Transcribe only** | Transcribe, Identify speakers | the transcript with its speakers |
 
 **Transcribe only** is the **Transcription only, no summary** box of the new-job form, under **Advanced**, rather than a card of its own in the form.
@@ -47,7 +47,7 @@ Transcription and speaker identification always run inside Voxtrama, on this mac
 
 **Create custom workflow** starts from scratch with **Start from scratch**, and **Duplicate** (or **Duplicate a system workflow**) starts from a system workflow.
 
-![Creating a custom workflow](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/workflow-custom.png)
+![Creating a custom workflow](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/workflow-custom.png)
 
 1. Open **Workflow** in the side bar and press **Create custom workflow**.
 2. Fill in the fields:

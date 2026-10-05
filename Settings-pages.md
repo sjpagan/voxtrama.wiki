@@ -2,7 +2,7 @@
 
 **Settings** in the sidebar opens what this installation runs with. The values are saved in `voxtrama.toml` in the data folder, a plain text file you can also edit by hand.
 
-![Settings](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/settings.png)
+![Settings](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/settings.png)
 
 ## Where the pages are
 
@@ -42,7 +42,7 @@ When the model server is not set up, the form reads **Ollama is not configured: 
 
 ## Data & privacy
 
-![Data & privacy](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/privacy.png)
+![Data & privacy](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/privacy.png)
 
 The page has five sections.
 
@@ -72,7 +72,7 @@ Each folder in **Who writes the files** shows **Write test passed** or **Cannot 
 
 The **Tune local processing** page shows three profile cards, one for each transcription profile. A card gives the model, the download size (or **On disk** once downloaded, with **Installed**), an estimate of the time **per hour of audio** on this machine, and a link to the licence.
 
-![The Local processing page](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/local-processing.png)
+![The Local processing page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/local-processing.png)
 
 - **Download** fetches the model of a card, and **Remove** deletes it. A model you remove is downloaded again the next time a job needs it.
 - **Fine-tune** holds **Cores per chunk** and **Parallel chunks**, each at most the cores of the machine. The section opens by itself when the numbers exceed the recommendation.
@@ -85,7 +85,7 @@ A card that does not fit the machine is disabled with its reason. If a chosen pr
 
 The **Add a local generative model** page says where Voxtrama finds the summary model. Without one, transcription works, and summaries, decisions and extraction do not.
 
-![The Model ready page](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/model-ready.png)
+![The Model ready page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
 
 - A reachable server shows **Connected** with its host, a **Recheck** button, and its models, each with its size and **Installed**.
 - A memory warning is shown when the recommended model looks too large for the machine.
@@ -102,7 +102,7 @@ The **Where your recordings live** page shows the data folder and three checks: 
 
 The **Models** page lists what is downloaded and what it costs on disk. At the top, **Profile**, **Parallelism**, **Generative model** and **Context window** show what the installation uses. Three sections follow.
 
-![The Models page](https://raw.githubusercontent.com/sjpagan/voxtrama/f5e80b09083fe4dd89fdf85365ad1a99980765cf/docs/guide/images/models.png)
+![The Models page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/models.png)
 
 | Section | What it lists |
 |---|---|

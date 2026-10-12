@@ -50,7 +50,7 @@ Which model to pick, in short:
 
 Inside the containers, the host is called `host.docker.internal`, so Voxtrama reaches Ollama at `http://host.docker.internal:11434`. With no address configured, the guided setup tries exactly that address.
 
-![The Model ready step, where Voxtrama connects to Ollama](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
+![The Model ready step, where Voxtrama connects to Ollama](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/model-ready.png)
 
 1. In Voxtrama, open the **Model ready** step of the guided setup. From a running installation: **Settings**, then **Restart setup**, then continue to **Model ready**.
 2. Wait for the panel to read "Ollama" with "Connected".

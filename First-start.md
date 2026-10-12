@@ -2,7 +2,7 @@
 
 The first time you open Voxtrama, it takes you to a guided setup of three steps that you can follow or skip. Voxtrama has already measured your machine and proposes the settings to use; the first job needs one download, the transcription model.
 
-![The first-start card on the home page, with the machine's proposal](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/first-start.png)
+![The first-start card on the home page, with the machine's proposal](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/first-start.png)
 
 ## The three steps
 
@@ -12,7 +12,7 @@ The guided setup has three steps, in this order: **Local processing**, **Model r
 
 The **Local processing** step offers three profiles, each a card with the model it runs, its download size and an estimate of how long an hour of audio takes on this machine.
 
-![Step 1 of the guided setup, Local processing](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/local-processing.png)
+![Step 1 of the guided setup, Local processing](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/local-processing.png)
 
 | Profile | Card title | Whisper model | Download |
 |---|---|---|---|
@@ -36,7 +36,7 @@ To skip the whole setup, press **Skip setup, use the proposal** on this step. Se
 
 The **Model ready** step, titled **Add a local generative model**, connects the summary model. Transcription works without one; recaps, decisions and extraction need it.
 
-![Step 2 of the guided setup, Model ready](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
+![Step 2 of the guided setup, Model ready](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/model-ready.png)
 
 1. Wait for the panel to show **Ollama** with **Connected**.
 

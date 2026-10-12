@@ -23,7 +23,7 @@ When the model is set but the server does not answer, the banner reads **No summ
 
 You should see: **Connected** with the server's host, and the models Ollama has, each with its size and **Installed**. Pick one and choose **Continue**. You can also choose the model later in **Settings** under **Change generative model**.
 
-![Model ready: Ollama found, with its models](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/model-ready.png)
+![Model ready: Ollama found, with its models](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/model-ready.png)
 
 Ollama runs outside Docker, directly on your machine. From inside the containers, Voxtrama reaches it at `host.docker.internal:11434`, which is the address the guided setup tries. [Set up the summary model](Set-up-the-summary-model) walks through the installation.
 

@@ -50,7 +50,7 @@ If the waveform cannot be drawn, the player says "No waveform for this recording
 
 ## Recap
 
-![The Recap tab](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-recap.png)
+![The Recap tab](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/job-recap.png)
 
 The **Recap** tab has one section per kind of result: **Key points**, then **Decisions**, **Concepts** or **Themes**, depending on the workflow. Each point shows the speaker and the time of the quote it rests on, for example "Alex · 4:12". Each section ends with its provenance: the workflow, the skill and the model that wrote it, separated by dots.
 
@@ -90,7 +90,7 @@ A point you corrected by hand shows **Edited**; see [Correct and regenerate](Cor
 
 ## Transcript
 
-![The Transcript tab, with each point of the recap tied to its passage](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-transcript.png)
+![The Transcript tab, with each point of the recap tied to its passage](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/job-transcript.png)
 
 The **Transcript** tab shows one bubble per speaker turn, the first speaker on the left and the second on the right, with the **Verified output** beside it. Each card of the **Verified output** shows its kind (**Key point**, **Decision**, **Concept** or **Theme**), the time of its evidence, its text and, at the foot, either **Evidence** with the speaker and the time, or **No evidence**. The card also carries **Needs review** or **Edited** when they apply.
 
@@ -105,7 +105,7 @@ To correct a point of the **Verified output**, see [Correct and regenerate](Corr
 
 ## Explore
 
-![The Explore tab](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-explore.png)
+![The Explore tab](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/job-explore.png)
 
 The **Explore** tab lists every sentence with its time and speaker, one per line. Search the whole recording with **Search transcript**, or filter one speaker with **All speakers**, a list that appears when the job has more than one speaker. Click a line, or press Enter on it, to play from there. When a filter is on, the search looks only at the lines still shown.
 

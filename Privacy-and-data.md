@@ -56,7 +56,7 @@ A voice print is biometric data. Keeping one would turn a transcription tool int
 
 Data is deleted in four ways.
 
-![The Data & privacy page, with the retention setting](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/privacy.png)
+![The Data & privacy page, with the retention setting](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/privacy.png)
 
 | How | What it removes |
 |---|---|

@@ -2,7 +2,7 @@
 
 Voxtrama is a self-hosted tool that transcribes recordings, tells the speakers apart and turns the transcript into a recap whose every point carries a quote you can play back. It is local-first: it runs in Docker on your own machine, offline once its models are downloaded, and the audio never leaves the installation unless you point a job at a remote model server yourself.
 
-![A finished job: the recap, with each point linked to the moment it was said](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-recap.png)
+![A finished job: the recap, with each point linked to the moment it was said](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/job-recap.png)
 
 ## What Voxtrama does
 

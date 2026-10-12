@@ -2,7 +2,7 @@
 
 Voxtrama tells the voices of a recording apart (speaker diarization), labels them `spk0`, `spk1` and so on, and lets you give each voice a name. Telling speakers apart is automatic and can be wrong, so every step on this page can be corrected by hand.
 
-![The Speakers tab](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/speakers.png)
+![The Speakers tab](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/speakers.png)
 
 ## How Voxtrama tells voices apart
 
@@ -69,7 +69,7 @@ When one sentence is attributed to the wrong person, change it in the **Explore*
 
     You should see: the line with the new speaker.
 
-![Giving one sentence to another speaker](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/explore-fix.png)
+![Giving one sentence to another speaker](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/explore-fix.png)
 
 Only that sentence changes. The speaker's other sentences and the name of the voice stay as they are. The **Explore** tab is the only place where a single sentence is changed; the chips on the **Transcript** tab only show who speaks.
 

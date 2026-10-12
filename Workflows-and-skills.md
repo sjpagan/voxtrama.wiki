@@ -4,7 +4,7 @@ A **workflow** is the list of steps a job runs. A **skill** is what one step doe
 
 Open **Workflow** in the side bar to see them.
 
-![The Workflow page](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/workflows.png)
+![The Workflow page](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/workflows.png)
 
 ## The system workflows
 
@@ -47,7 +47,7 @@ Transcription and speaker identification always run inside Voxtrama, on this mac
 
 **Create custom workflow** starts from scratch with **Start from scratch**, and **Duplicate** (or **Duplicate a system workflow**) starts from a system workflow.
 
-![Creating a custom workflow](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/workflow-custom.png)
+![Creating a custom workflow](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/workflow-custom.png)
 
 1. Open **Workflow** in the side bar and press **Create custom workflow**.
 2. Fill in the fields:

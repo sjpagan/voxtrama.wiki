@@ -12,7 +12,7 @@ A recap needs a summary model. Without one, the job still produces the transcrip
 
 1. Open Voxtrama in your browser, at the address your installation uses (`http://localhost:8000` unless you changed the port).
 
-    ![The New job form](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/new-job.png)
+    ![The New job form](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/new-job.png)
 
     You should see: the **New job** page, with an **Audio** card, a **Workflow** card and a **Start job** button.
 
@@ -51,7 +51,7 @@ A recap needs a summary model. Without one, the job still produces the transcrip
 >
 > A point marked **Needs review** has no quote Voxtrama could find in the transcript. Listen to the recording before you use it. [Read and check the results](Read-and-check-the-results) shows how.
 
-![A finished job, on its recap](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/job-recap.png)
+![A finished job, on its recap](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/job-recap.png)
 
 ## Run the demo from the command line
 

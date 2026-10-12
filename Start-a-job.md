@@ -2,7 +2,7 @@
 
 A job is one recording, one workflow and the choices it runs with. You start it from the home page, which is titled **New job**.
 
-![The new-job form with two files added](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/new-job.png)
+![The new-job form with two files added](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/new-job.png)
 
 ## Add the audio
 
@@ -81,7 +81,7 @@ When you leave **Context** empty, Voxtrama deduces a context from the transcript
 
 **Advanced** is closed by default. It opens the choices this one job can make. Each field starts from the installation's own setting and shows the tag **Default**. A field you move shows **Changed**, and only changed fields become the job's own choices.
 
-![The Advanced options](https://raw.githubusercontent.com/sjpagan/voxtrama/2483833707c2cc715409ad00fe590d2a70a46757/docs/guide/images/new-job-advanced.png)
+![The Advanced options](https://raw.githubusercontent.com/sjpagan/voxtrama/35fd7b3fed2edbbd3654c061855ff1a8f5b33915/docs/guide/images/new-job-advanced.png)
 
 | Option | Values | What it does |
 |---|---|---|
